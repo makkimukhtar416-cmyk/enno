@@ -1,0 +1,27 @@
+.nav-main{
+    background-color: white !important;
+    border-radius: 70px;
+    padding: 12px 30px;
+}
+.btn-nav:hover{
+    background-color: #308ef2
+}
+:root{
+    --blue-color: #0d83fd;
+}
+.nav-home{
+color: var(--blue-color);
+}
+.nav-child ul li a{
+font-weight: 500;
+font-size: 16px;
+}
+.nav-child ul li a:hover{
+color: #0d83fd;
+
+}
+header{
+       background: linear-gradient(135deg,
+ color-mix(in srgb,  #0d83fd, transparent 95%) 50%,
+ color-mix(in srgb, #0d83fd, transparent 98%) 25%, transparent 50%);
+}
